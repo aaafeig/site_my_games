@@ -61,4 +61,4 @@ let user = {
 //task10
 
 let userName = prompt('Your name: ')
-alert('Hi, ${userName}!')
+alert(`Hi, ${userName}!`)

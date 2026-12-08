@@ -169,29 +169,28 @@ button {
 .about__games-preview-row--bottom {
   align-items: flex-end;
 }
-.about__games-preview-link {
+.about__games-preview-row_link {
   text-decoration: none;
-  display: block;
 }
-.about__games-preview-card {
+.about__games-preview-row-card {
   background-color: white;
   border-radius: 30px;
   padding-bottom: 36px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-.about__games-preview-card:hover {
+.about__games-preview-row-card:hover {
   transform: scale(1.05);
 }
-.about__games-preview-card-image {
+.about__games-preview-row-card__image {
   border-radius: 30px;
 }
-.about__games-preview-card-content {
+.about__games-preview-row-card__content {
   display: flex;
   flex-direction: column;
   gap: 16px;
   margin: 35px;
 }
-.about__games-preview-card-number {
+.about__games-preview-row-card__content-num {
   color: rgb(32, 32, 39);
   font-size: 16px;
   font-weight: 500;
@@ -199,7 +198,7 @@ button {
   letter-spacing: 0px;
   text-align: left;
 }
-.about__games-preview-card-name {
+.about__games-preview-row-card__content-name {
   color: rgb(32, 32, 39);
   font-size: 32px;
   font-weight: 700;
@@ -207,7 +206,7 @@ button {
   letter-spacing: 0px;
   text-align: left;
 }
-.about__games-preview-card-button {
+.about__games-preview-row-card__content-button {
   display: none;
 }
 
@@ -448,7 +447,7 @@ button {
     align-content: flex-start;
     margin-top: 32px;
   }
-  .about__games-preview-card-button {
+  .about__games-preview-row-card__content-button {
     display: block;
     box-sizing: border-box;
     border: 1px solid rgb(32, 32, 39);

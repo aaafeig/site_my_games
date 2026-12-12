@@ -718,7 +718,7 @@ button {
   .game-detail__image {
     max-width: 50%;
     -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     border-radius: 30px;
   }
   .footer {
